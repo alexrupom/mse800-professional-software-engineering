@@ -6,6 +6,12 @@ print('prints average temperature')
 average_temperature = sum(temperatures) / len(temperatures)
 print('average temperature {}'.format(average_temperature))
 
+print('Maximum temperature')
+print('max temperature: {}'.format(max(temperatures)))
+
+print('Minimum temperature')
+print('min temperature: {}'.format(min(temperatures)))
+
 print('prints all temperature in celsius to fahrenheit')
 for celsius in temperatures:
   fahrenheit = celsius * 9/5 + 32
