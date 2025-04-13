@@ -2,6 +2,10 @@ import numpy as np
 temperatures = np.array([18.5, 19, 20, 25.0, 2, 30, 13.9])
 selected_temperature = 20
 
+print('prints average temperature')
+average_temperature = sum(temperatures) / len(temperatures)
+print('average temperature {}'.format(average_temperature))
+
 print('prints all temperature in celsius to fahrenheit')
 for celsius in temperatures:
   fahrenheit = celsius * 9/5 + 32
