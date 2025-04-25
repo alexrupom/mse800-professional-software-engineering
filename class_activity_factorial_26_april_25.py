@@ -6,6 +6,6 @@ def calculate_factorial(number):
   for value in number_list:
     factorial = factorial * value
   
-  return factorial
+  return factorial, number_list
 
 print('factorial', calculate_factorial(7))
