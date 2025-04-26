@@ -1,0 +1,44 @@
+Classes
+* check_in
+* check_out
+* authentication
+* students
+* courses
+* attendance_report
+
+class Authentication
+  def find_student
+    # find student in db
+  
+  def validate
+    #find if the student is enrolled for class
+  
+class Students
+  def list
+    # list of students
+  
+  CRUD of student function
+
+class Courses
+  def list
+    # list of courses
+CRUD of student function
+
+class CheckIn
+  def authentication
+    # use authentication class
+  
+  def check_in
+    # check_in student as attended
+
+class check_out
+  def authentication
+    # use authentication class
+
+  def check_out
+    # check_out student as attended
+
+class AttendanceReport
+
+  def list
+    # list of student with attendance of each class
