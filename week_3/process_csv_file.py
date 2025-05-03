@@ -6,4 +6,4 @@ class ProcessCsvFile:
     print(file_data.head())
 
 
-print('read_csv', ProcessCsvFile.read_csv_file())
+ProcessCsvFile.read_csv_file()
