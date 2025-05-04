@@ -1,7 +1,7 @@
 class ProcessTextFile:
-  def count_text_file():
-    with open("week_3/sample_text.txt", "r") as file:
+  def count_text_file(file_path):
+    with open(file_path, "r") as file:
       print('counter:', file.read().count("__"))
 
 
-ProcessTextFile.count_text_file()
+# ProcessTextFile.count_text_file()
