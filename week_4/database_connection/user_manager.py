@@ -39,7 +39,7 @@ def delete_user(user_id):
 def advance_search_user(id, name):
     conn = create_connection()
     cursor = conn.cursor()
-    cursor.execute("SELECT * FROM users WHERE name LIKE ? AND id = ?", ('%' + name + '%', id))
+    cursor.execute("SELECT * FROM users WHERE name LIKE ? AND id = ?", (name + '%', id))
     rows = cursor.fetchall()
     conn.close()
     return rows
