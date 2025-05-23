@@ -1,5 +1,5 @@
 from database import create_tables
-from user_manager import add_user, view_users, search_user, delete_user, advance_search_user
+from user_manager import add_user, view_users, search_user, delete_user, advance_search_user, enroll_to_course, search_user_and_courser
 from course_manager import add_course, view_courses
 
 def menu():
@@ -11,6 +11,8 @@ def menu():
     print("5. Delete User by ID")
     print("6. Add Course")
     print("7. View All Courses")
+    print("8. Enrol User to Course")
+    print("9. Seach Users by Name and Course ID")
     print("0. Exit")
 
 def main():
@@ -48,6 +50,14 @@ def main():
             courses = view_courses()
             for course in courses:
                 print(course)
+        elif choice == '8':
+            user_id = input("Enter User ID: ")
+            course_id = input("Enter Course ID: ")
+            enroll_to_course(user_id, course_id)
+        elif choice == '9':
+            user_name = input("Enter User Name: ")
+            course_id = input("Enter Course ID: ")
+            search_user_and_courser(user_name, course_id)
         elif choice == '0':
             print("Goodbye!")
             break

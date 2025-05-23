@@ -43,3 +43,19 @@ def advance_search_user(id, name):
     rows = cursor.fetchall()
     conn.close()
     return rows
+
+def enroll_to_course(user_id, course_id):
+    conn = create_connection()
+    cursor = conn.cursor()
+    cursor.execute("UPDATE users SET course_id = ? WHERE id = ?", (course_id, user_id))
+    conn.commit()
+    conn.close()
+    print("User enrolled to course")
+
+def search_user_and_courser(user_name, course_id):
+    conn = create_connection()
+    cursor = conn.cursor()
+    cursor.execute("SELECT * FROM users WHERE name LIKE ? AND course_id = ?", (user_name + '%', course_id))
+    rows = cursor.fetchall()
+    conn.close()
+    return rows
