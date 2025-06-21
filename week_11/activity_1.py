@@ -13,3 +13,9 @@ class TestMathOperations(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+# Unit test is used to check functionality of a method or class
+# if the output of the method is logically correct or not. It is 
+# also best to check it worst case scenarios if the function is 
+# working or not. It is important to do unit test as it helps to ensure
+# code quality and this prevent bugs.
